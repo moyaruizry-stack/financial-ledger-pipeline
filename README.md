@@ -22,7 +22,7 @@ The processed financial records are cleanly structured and loaded directly into 
 │   └── ledger.db                  # The local relational SQLite database
 ├── src/
 │   ├── generate_data.py           # Synthetic financial data generator engine
-│   ├── pipeline.py                 # Core ETL (Extract, Transform, Load) processing script
+│   ├── pipeline.py                # Core ETL (Extract, Transform, Load) processing script
 │   └── analysis_queries.sql       # Pre-compiled corporate production analytical SQL queries
 ├── app.py                         # Interactive command-line control console
 ├── requirements.txt               # System environment dependencies
