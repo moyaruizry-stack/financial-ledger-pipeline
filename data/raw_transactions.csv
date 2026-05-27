@@ -1,0 +1,101 @@
+Transaction_Date,Description,Amount,Account_Type
+2026-01-17,ATM Cash Withdrawl,-147.07,Checking_Debit
+2026-01-06,E-Transfer Received,181.69,Checking_Debit
+2026-01-14,Amazon Purchase,-176.62,Visa_Credit
+2026-03-17,Canadian Tire Fuel,-51.98,Visa_Credit
+2026-02-03,E-Transfer Received,184.22,Checking_Debit
+2026-03-14,Canadian Tire Fuel,-61.44,Visa_Credit
+2026-01-30,Walmart Supercenter,-149.81,Visa_Credit
+2026-01-07,Uber Eats,-29.63,Visa_Credit
+2026-03-24,ATM Cash Withdrawl,-145.84,Checking_Debit
+2026-02-23,E-Transfer Received,142.33,Checking_Debit
+2026-03-08,ATM Cash Withdrawl,-128.52,Checking_Debit
+2026-02-21,Payroll,3788.04,Checking_Debit
+2026-02-03,Canadian Tire Fuel,-66.86,Visa_Credit
+2026-02-01,Amazon Purchase,-81.72,Visa_Credit
+2026-03-01,Canadian Tire Fuel,-62.69,Visa_Credit
+2026-02-03,Netflix Subscription,-19.93,Visa_Credit
+2026-03-08,Uber Eats,-35.63,Visa_Credit
+2026-01-20,Netflix Subscription,-19.56,Visa_Credit
+2026-01-11,Amazon Purchase,-47.57,Visa_Credit
+2026-01-29,E-Transfer Received,53.78,Checking_Debit
+2026-03-23,Amazon Purchase,-96.8,Visa_Credit
+2026-03-14,Rent Payment,-1200.0,Checking_Debit
+2026-02-26,Payroll,2699.06,Checking_Debit
+2026-01-27,E-Transfer Received,185.6,Checking_Debit
+2026-03-04,ATM Cash Withdrawl,-135.1,Checking_Debit
+2026-01-21,Canadian Tire Fuel,-56.25,Visa_Credit
+2026-01-06,Uber Eats,-27.71,Visa_Credit
+2026-01-02,Walmart Supercenter,-34.73,Visa_Credit
+2026-01-11,Walmart Supercenter,-84.69,Visa_Credit
+2026-01-18,Rent Payment,-1200.0,Checking_Debit
+2026-02-06,Payroll,4454.15,Checking_Debit
+2026-02-15,ATM Cash Withdrawl,-106.86,Checking_Debit
+2026-03-25,Walmart Supercenter,-114.45,Visa_Credit
+2026-01-19,ATM Cash Withdrawl,-73.71,Checking_Debit
+2026-02-10,Payroll,3763.91,Checking_Debit
+2026-03-25,Amazon Purchase,-21.54,Visa_Credit
+2026-03-15,Canadian Tire Fuel,-66.78,Visa_Credit
+2026-03-28,Amazon Purchase,-134.16,Visa_Credit
+2026-01-01,Canadian Tire Fuel,-53.28,Visa_Credit
+2026-03-16,ATM Cash Withdrawl,-95.58,Checking_Debit
+2026-03-14,Rent Payment,-1200.0,Checking_Debit
+2026-03-21,ATM Cash Withdrawl,-58.71,Checking_Debit
+2026-03-11,ATM Cash Withdrawl,-110.93,Checking_Debit
+2026-03-09,Netflix Subscription,-19.92,Visa_Credit
+2026-03-31,Rent Payment,-1200.0,Checking_Debit
+2026-01-06,Netflix Subscription,-19.09,Visa_Credit
+2026-03-06,Payroll,4450.32,Checking_Debit
+2026-02-10,ATM Cash Withdrawl,-82.56,Checking_Debit
+2026-03-22,Rent Payment,-1200.0,Checking_Debit
+2026-01-27,Amazon Purchase,-164.31,Visa_Credit
+2026-02-14,Netflix Subscription,-19.75,Visa_Credit
+2026-03-17,E-Transfer Received,184.16,Checking_Debit
+2026-01-17,Walmart Supercenter,-68.24,Visa_Credit
+2026-01-18,Netflix Subscription,-19.86,Visa_Credit
+2026-03-19,Amazon Purchase,-90.48,Visa_Credit
+2026-01-01,E-Transfer Received,93.0,Checking_Debit
+2026-03-30,ATM Cash Withdrawl,-143.77,Checking_Debit
+2026-02-02,Uber Eats,-19.07,Visa_Credit
+2026-01-13,Canadian Tire Fuel,-61.07,Visa_Credit
+2026-01-28,Canadian Tire Fuel,-69.04,Visa_Credit
+2026-01-05,Canadian Tire Fuel,-54.23,Visa_Credit
+2026-02-21,E-Transfer Received,179.53,Checking_Debit
+2026-04-01,Uber Eats,-17.92,Visa_Credit
+2026-03-19,ATM Cash Withdrawl,-115.02,Checking_Debit
+2026-03-29,Canadian Tire Fuel,-61.36,Visa_Credit
+2026-01-02,Walmart Supercenter,-37.57,Visa_Credit
+2026-03-06,E-Transfer Received,98.35,Checking_Debit
+2026-02-28,Netflix Subscription,-19.63,Visa_Credit
+2026-02-12,Netflix Subscription,-19.77,Visa_Credit
+2026-02-06,Netflix Subscription,-19.56,Visa_Credit
+2026-02-12,Amazon Purchase,-80.85,Visa_Credit
+2026-01-30,ATM Cash Withdrawl,-104.94,Checking_Debit
+2026-01-15,ATM Cash Withdrawl,-144.41,Checking_Debit
+2026-04-01,Payroll,3731.6,Checking_Debit
+2026-01-11,Canadian Tire Fuel,-54.68,Visa_Credit
+2026-01-03,Uber Eats,-20.39,Visa_Credit
+2026-02-09,Netflix Subscription,-19.94,Visa_Credit
+2026-02-23,Amazon Purchase,-136.68,Visa_Credit
+2026-02-01,Canadian Tire Fuel,-54.46,Visa_Credit
+2026-03-31,Canadian Tire Fuel,-61.73,Visa_Credit
+2026-03-24,E-Transfer Received,82.61,Checking_Debit
+2026-01-03,Payroll,3885.65,Checking_Debit
+2026-03-22,Amazon Purchase,-58.38,Visa_Credit
+2026-02-09,Payroll,3901.31,Checking_Debit
+2026-01-16,Payroll,2896.53,Checking_Debit
+2026-03-04,Rent Payment,-1200.0,Checking_Debit
+2026-01-19,Walmart Supercenter,-52.32,Visa_Credit
+2026-01-24,Netflix Subscription,-19.9,Visa_Credit
+2026-04-01,Rent Payment,-1200.0,Checking_Debit
+2026-03-25,E-Transfer Received,69.96,Checking_Debit
+2026-02-27,Payroll,4582.3,Checking_Debit
+2026-02-04,Rent Payment,-1200.0,Checking_Debit
+2026-03-13,Rent Payment,-1200.0,Checking_Debit
+2026-02-03,Canadian Tire Fuel,-68.32,Visa_Credit
+2026-04-01,E-Transfer Received,78.69,Checking_Debit
+2026-01-13,Rent Payment,-1200.0,Checking_Debit
+2026-02-05,E-Transfer Received,53.45,Checking_Debit
+2026-02-11,Rent Payment,-1200.0,Checking_Debit
+2026-03-16,Amazon Purchase,-170.94,Visa_Credit
+2026-03-22,Netflix Subscription,-19.93,Visa_Credit
